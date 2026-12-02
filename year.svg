@@ -12,7 +12,7 @@
 
   <desc id="desc">
     Daily contribution activity represented by characters.
-    1518 aggregate contributions are represented.
+    1523 aggregate contributions are represented.
   </desc>
 
   <style>
@@ -191,11 +191,6 @@
   
   <text
     x="84.0"
-    y="94.0"
-    class="level-0 signal"
-  >·</text>
-  <text
-    x="84.0"
     y="109.0"
     class="level-4 signal"
   >@</text>
@@ -857,15 +852,15 @@
   <text
     x="258.8"
     y="94.0"
-    class="level-3 signal"
-  >#</text>
-  <text
-    x="258.8"
-    y="109.0"
     class="level-4 signal"
   >@</text>
   <text
     x="258.8"
+    y="109.0"
+    class="level-4 signal"
+  >@</text>
+  <text
+    x="258.8"
     y="124.0"
     class="level-0 signal"
   >·</text>
@@ -952,15 +947,15 @@
   <text
     x="286.4"
     y="64.0"
-    class="level-3 signal"
-  >#</text>
-  <text
-    x="286.4"
-    y="79.0"
     class="level-4 signal"
   >@</text>
   <text
     x="286.4"
+    y="79.0"
+    class="level-4 signal"
+  >@</text>
+  <text
+    x="286.4"
     y="94.0"
     class="level-1 signal"
   >:</text>
@@ -972,8 +967,8 @@
   <text
     x="286.4"
     y="124.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="286.4"
     y="139.0"
@@ -1107,8 +1102,8 @@
   <text
     x="323.2"
     y="109.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="323.2"
     y="124.0"
@@ -1577,8 +1572,8 @@
   <text
     x="442.8"
     y="154.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="452.0"
     y="64.0"
@@ -1687,8 +1682,8 @@
   <text
     x="479.6"
     y="64.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="479.6"
     y="79.0"
@@ -1737,8 +1732,8 @@
   <text
     x="488.8"
     y="109.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="488.8"
     y="124.0"
@@ -1747,13 +1742,13 @@
   <text
     x="488.8"
     y="139.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="488.8"
     y="154.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="498.0"
     y="64.0"
@@ -1812,8 +1807,8 @@
   <text
     x="507.2"
     y="124.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="507.2"
     y="139.0"
@@ -1957,8 +1952,8 @@
   <text
     x="544.0"
     y="139.0"
-    class="level-3 signal"
-  >#</text>
+    class="level-4 signal"
+  >@</text>
   <text
     x="544.0"
     y="154.0"
@@ -2012,6 +2007,11 @@
   <text
     x="562.4"
     y="94.0"
+    class="level-2 signal"
+  >+</text>
+  <text
+    x="562.4"
+    y="109.0"
     class="level-0 signal"
   >·</text>
 
