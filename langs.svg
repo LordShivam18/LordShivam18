@@ -121,7 +121,7 @@
     y="78"
     text-anchor="end"
     class="secondary language-value"
-  >85.1%</text>
+  >85.0%</text>
 
   <rect
     x="26"
@@ -135,7 +135,7 @@
   <rect
     x="26"
     y="86"
-    width="148.87"
+    width="148.78"
     height="5"
     rx="2.5"
     class="bar-fill"
@@ -151,7 +151,7 @@
     y="107"
     text-anchor="end"
     class="secondary language-value"
-  >9.5%</text>
+  >9.6%</text>
 
   <rect
     x="26"
@@ -165,7 +165,7 @@
   <rect
     x="26"
     y="115"
-    width="16.62"
+    width="16.75"
     height="5"
     rx="2.5"
     class="bar-fill"
